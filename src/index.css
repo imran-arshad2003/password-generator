@@ -1,0 +1,15 @@
+@import "tailwindcss";
+body{
+  background-color: blue;
+}
+
+@layer base{
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+  }
+}
+
+.slider{
+  background-color: rgb(188, 208, 255);
+}
+
